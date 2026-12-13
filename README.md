@@ -1,2 +1,2 @@
-##I am currently studying Computer vision, specifically Semantic Segmentation.
+I am currently studying Computer vision, specifically Semantic Segmentation.
 
