@@ -2,10 +2,8 @@
 
 ### FCN 32
 
-<img width="2250" height="750" alt="sample_cat_result" src="https://github.com/user-attachments/assets/9a53b377-7c74-4dc1-ba38-97a513eedd57" />
+<img width="2250" alt="FCN-32s result" src="CY_FCN/results/fcn32s_result.png" />
 
-It seems to work quite well.
+<img width="2250" alt="FCN-16s result" src="CY_FCN/results/fcn16s_result.png" />
 
-<img width="2250" height="750" alt="natsuNdr_result" src="https://github.com/user-attachments/assets/a0a4022a-c00f-47f3-af61-0be66f382b59" />
-
-The pre-trained model has not been trained on plushie.
+<img width="2250" alt="FCN-8s result" src="CY_FCN/results/fcn8s_result.png" />
