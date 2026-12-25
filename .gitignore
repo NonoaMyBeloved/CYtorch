@@ -1,3 +1,9 @@
+# Dataset
+/data/
+
+# Training checkpoints
+/checkpoints/
+
 # Virtual environment
 .venv/
 venv/
